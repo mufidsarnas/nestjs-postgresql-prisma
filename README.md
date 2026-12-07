@@ -53,7 +53,7 @@ npx prisma migrate dev --config prisma7.config.ts
 # Mode development (auto-reload)
 npm run start:dev
 ```
-Secara default, server NestJS akan berjalan di `http://localhost:3000`.
+Secara default, server NestJS akan berjalan di `http://localhost:3001` (atau sesuai variabel `PORT` jika diatur di `.env`), dengan CORS diaktifkan untuk `http://localhost:5173`.
 
 ## Script yang Tersedia
 
