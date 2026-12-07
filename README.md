@@ -42,6 +42,7 @@ Keterangan:
 > **Penting:** Jangan pernah meng-commit atau membagikan file `.env` Anda karena berisi kredensial sensitif.
 
 ### 4. Setup Database dengan Prisma
+Pastikan DbAdmin4 kalian sudah diaktifkan ya
 Generate Prisma Client dan jalankan migrasi database:
 ```bash
 npx prisma generate --config prisma7.config.ts
